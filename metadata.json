@@ -1,0 +1,6 @@
+{
+  "name": "Pink White 3D Digital Cockpit",
+  "description": "Interactive luxury 3D automotive digital instrument cluster in pearl white and rose gold with real-time gauges, steering, gears, lights, and synthesized audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
